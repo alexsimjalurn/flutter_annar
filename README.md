@@ -1,16 +1,44 @@
-# project1
+# ໂປຣເຈັກ Flutter Annar
 
-A new Flutter project.
+ແອັບພລິເຄຊັນນີ້ເປັນໜ້າທົດລອງສຳຫຼັບການປ້ອນຊື່ແລະລະຫັດຜ່ານ ແລະໂຊວຂໍ້ມູນທີ່ກວດສອບໄດ້ 2 ຮູບແບບ:
 
-## Getting Started
+- Popup (Dialog) ທີ່ມີການອອກແບບຄ້າຍຮູບຕົວຢ່າງ
+- Snackbar ສຳລັບແຈ້ງເຕືອນດ່ວນຢູ່ດ້ານລຸ່ມ
 
-This project is a starting point for a Flutter application.
+## ຄຸນສົມບັດຫຼັກ
 
-A few resources to get you started if this is your first Flutter project:
+1. ຊ່ອງ TextField ສຳຫຼັບ `ຊື່` ແລະ `ລະຫັດຜ່ານ`
+2. ປຸ່ມ Popup ສຳຫຼັບສະແດງຂໍ້ມູນເປັນ Dialog ກາງຈໍ
+3. ປຸ່ມ Snackbar ເພື່ອສະແດງຂໍ້ມູນດ່ວນ
+4. ປຸ່ມຍົກເລີກສຳຫຼັບລ້າງຂໍ້ມູນແລະກັບໂຟກັດໄປຫາຊ່ອງຊື່
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## ຄຳສັ່ງໃນການເຮັດວຽກ
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+ຕິດຕັ້ງການພຶງພາ:
+
+```bash
+flutter pub get
+```
+
+ລົບເຄື່ອງສ້າງ (ຖ້າຈຳເປັນ):
+
+```bash
+flutter clean
+```
+
+ຮັນແອັບ:
+
+```bash
+flutter run -d chrome    # ໃຊ້ Chrome
+flutter run -d windows   # ໃຊ້ Windows Desktop
+```
+
+## ຄຳແນະນຳເພີ່ມເຕີມ
+
+- ຫຼັງຈາກກົດປຸ່ມ Popup ຫຼື Snackbar ຂໍ້ມູນຈະຖືກດືງຈາກ TextField ແລະສະແດງທັນທີ
+- Popup ມີປຸ່ມ “ປິດ” ຢູ່ທາງຂວາລຸ່ມເພື່ອປິດ Dialog
+- ຖ້າປຸ່ມຍົກເລີກຖືກກົດ TextField ທັງສອງຈະຖືກລ້າງ ແລະຟອກັດຈະກັບໄປຫາຊ່ອງຊື່
+
+## ການອ້າງອີງ
+
+- ພື້ນຖານ Flutter: [docs.flutter.dev](https://docs.flutter.dev/)
